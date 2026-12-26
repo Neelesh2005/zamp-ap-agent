@@ -1,0 +1,17 @@
+# NEVER upload API keys or secrets
+.env
+backend/.env
+
+# Local virtual environment, caches, and database
+backend/venv/
+__pycache__/
+*.pyc
+backend/ap_agent.db
+
+# Node packages and local build output
+frontend/node_modules/
+frontend/dist/
+
+# Runtime uploads and private Q&A backup PDF
+uploads/
+pocket_backup_invoices/
